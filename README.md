@@ -1,7 +1,7 @@
 # Hola, soy Laura Velazquez 👋
 
 Estudiante avanzada de **Ingeniería en Computación** en la Universidad Nacional de Río Negro (UNRN), Bariloche.
-Docente técnica de electrónica y programación con más de 10 años de experiencia en educación técnica secundaria.
+Docente técnica de nivel medio con más de 10 años de experiencia en educación técnica secundaria.
 
 Me interesa especialmente el desarrollo de software para **sistemas embebidos**, **adquisición de datos** y **sistemas de misión crítica**.
 En paralelo a mi carrera, me estoy formando de manera autodidacta en **Machine Learning**, trabajando con TensorFlow, Keras y PyTorch.
