@@ -31,7 +31,7 @@ En paralelo a mi carrera, me estoy formando de manera autodidacta en **Machine L
 
 Proyecto personal de punta a punta: un clasificador de imágenes que reconoce flora autóctona de la Patagonia y avisa cuando aparecen especies invasoras.
 
-- **Demo pública:** probala con tus propias fotos en [Nativa en Hugging Face](https://huggingface.co/spaces/lauvelazquez/nativa) ([modelo publicado](https://huggingface.co/lauvelazquez/nativa-flora-patagonica))
+- **Demo pública:** probala con tus propias fotos en [Nativa en Hugging Face](https://huggingface.co/spaces/lauvelazquez/nativa) 
 - **Datos:** descarga automatizada de observaciones de GBIF/iNaturalist, limpieza y división en entrenamiento, validación y prueba
 - **Modelo:** *transfer learning* con una CNN preentrenada sobre 15 especies, con ~82% de exactitud
 - **Respuesta por niveles:** especie, género (*Nothofagus*) o "no estoy segura" con las 3 opciones más probables
