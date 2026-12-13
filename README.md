@@ -26,6 +26,20 @@ En paralelo a mi carrera, me estoy formando de manera autodidacta en **Machine L
 
 ## 🚁 Proyectos destacados
 
+
+### [Nativa: reconocimiento de flora patagónica con IA](https://github.com/lauravelazquez25/flora-patagonica-ia)
+
+Proyecto personal de punta a punta: un clasificador de imágenes que reconoce flora autóctona de la Patagonia y avisa cuando aparecen especies invasoras.
+
+- **Demo pública:** probala con tus propias fotos en [Nativa en Hugging Face](https://huggingface.co/spaces/lauvelazquez/nativa) ([modelo publicado](https://huggingface.co/lauvelazquez/nativa-flora-patagonica))
+- **Datos:** descarga automatizada de observaciones de GBIF/iNaturalist, limpieza y división en entrenamiento, validación y prueba
+- **Modelo:** *transfer learning* con una CNN preentrenada sobre 15 especies, con ~82% de exactitud
+- **Respuesta por niveles:** especie, género (*Nothofagus*) o "no estoy segura" con las 3 opciones más probables
+- **Open-set:** clase "otra planta" (~60 especies) que baja las falsas alarmas ante especies desconocidas del 46% al 15%
+- **Umbrales calibrados en validación:** la alerta de especie invasora tiene ≥97% de precisión
+- **Proceso documentado:** notebooks reproducibles, un memo técnico por etapa, código en `src/` con ruff y pytest
+- **Próximos pasos:** llevarlo a una app móvil que funcione sin conexión
+
 ### [AirWatch — Sistema embebido de monitoreo con dron](https://github.com/lauravelazquez25/Dron-Laboratorio-de-Sistemas-Embebidos)
 Proyecto construido desde cero para la asignatura *Laboratorio de Sistemas Embebidos* (UNRN).
 
