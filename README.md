@@ -62,10 +62,11 @@ Proyecto integrador para *Introducción a los Sistemas Distribuidos y Paralelos*
 
 ---
 
-## 📚 Formación en curso
-
-- 🎓 Ingeniería en Computación — UNRN (en curso, promedio 8,42/10)
-- 🎓 Licenciatura en Ciberdefensa- UNDEF-FADENA
+## 📚 Formación 
+- 🎓 Técnica Universitaria en Computación- UNRN 
+- 🎓 Ingeniería en Computación — UNRN (en curso)
+- 🎓 Licenciatura en Ciberdefensa- UNDEF-FADENA (en curso)
+  
 - 📖 IBM AI Engineering Professional Certificate — Coursera (en progreso)
 - 🏫 Becaria seleccionada — Escuela Internacional CACIC 2025
   *(curso: Inteligencia Artificial Generativa y Agentes Inteligentes)*
